@@ -1,0 +1,11 @@
+{
+  "moosestack": {
+    "command": "npx",
+    "args": ["@514labs/moose-lsp", "--stdio"],
+    "extensionToLanguage": {
+      ".ts": "typescript",
+      ".tsx": "typescriptreact",
+      ".py": "python"
+    }
+  }
+}

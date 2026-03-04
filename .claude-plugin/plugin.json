@@ -1,0 +1,11 @@
+{
+  "name": "moosestack",
+  "version": "1.0.0",
+  "description": "Full MooseStack agent harness: MooseDev MCP, Context7 docs, LSP, CLI auto-install, and ClickHouse best practices skill.",
+  "author": {
+    "name": "514 Labs",
+    "url": "https://github.com/514-labs"
+  },
+  "keywords": ["moosestack", "moose", "clickhouse", "data-engineering", "514labs"],
+  "repository": "https://github.com/514-labs/moosestack-claude-plugin"
+}
